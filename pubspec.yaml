@@ -1,0 +1,72 @@
+name: solar_quotation_app
+description: A comprehensive solar system quotation app
+version: 1.0.0+1
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.2
+  provider: ^6.1.5+1
+  sqflite: ^2.4.2
+  path_provider: ^2.1.5
+  firebase_core: ^4.4.0
+  firebase_auth: ^6.1.4
+  pdf: ^3.11.3
+  printing: ^5.14.2
+  flutter_form_builder: ^10.2.0
+  form_builder_validators: ^11.2.0
+  intl: ^0.20.2
+  dio: ^5.9.1
+  get_it: ^9.2.0
+  uuid: ^4.5.2
+  logger: ^2.6.2
+  connectivity_plus: ^7.0.0
+  flutter_svg: ^2.2.3
+  cached_network_image: ^3.4.1
+  shimmer: ^3.0.0
+  flutter_slidable: ^4.0.3
+  google_fonts: ^8.0.0
+  equatable: ^2.0.8
+  dartz: ^0.10.1
+  cloud_firestore: ^6.1.2
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.4
+  flutter_native_splash: ^2.4.7
+  build_runner: ^2.10.5
+  json_serializable: ^6.12.0
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/app_logo.png"
+  min_sdk_android: 21
+  adaptive_icon_background: "#FFFFFF"
+  adaptive_icon_foreground: "assets/images/app_logo.png"
+  web:
+    generate: true
+    image_path: "assets/images/app_logo.png"
+  windows:
+    generate: true
+    image_path: "assets/images/app_logo.png"
+  macos:
+    generate: true
+    image_path: "assets/images/app_logo.png"
+
+flutter_native_splash:
+  color: "#FFFFFF"
+  image: assets/images/app_logo.png
+  android_12:
+    color: "#FFFFFF"
+    image: assets/images/app_logo.png
+  ios: true
+  web: true
+  android: true
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/images/
